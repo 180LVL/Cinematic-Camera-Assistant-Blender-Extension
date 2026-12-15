@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "cinematic_camera_assistant"
+version = "1.0.0"
+name = "Cinematic Camera Assistant Pro"
+tagline = "Subject-aware cinematic cameras, rigs, motion and shots"
+maintainer = "180LVL"
+type = "add-on"
+website = "https://github.com/180LVL/Cinematic-Camera-Assistant-Blender-Extension"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Camera", "Animation", "Lighting", "Compositing", "Render"]
+
+[permissions]
+files = "Read/write presets, shot metadata and FBX exports"
